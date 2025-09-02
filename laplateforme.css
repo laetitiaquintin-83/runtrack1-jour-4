@@ -1,0 +1,502 @@
+/* ==== RESET CSS ==== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ==== TYPOGRAPHIE & BASE ==== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #222;
+    padding: 0 20px;
+}
+
+h1,
+h2,
+h3 {
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 0.5em;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-top: 1.5em;
+}
+
+h3 {
+    font-size: 1.3rem;
+    margin-top: 1em;
+}
+
+/* ==== NAVIGATION ==== */
+header {
+    background-color: #004080;
+    padding: 1rem 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+nav ul li {
+    position: relative;
+}
+
+nav ul li a {
+    color: #eee;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.3em 0.6em;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background-color: #0099ff;
+    color: white;
+}
+
+/* Sous-menus (ajout) */
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #0059b3;
+    min-width: 200px;
+    z-index: 1000;
+    padding: 0.5em 0;
+    border-radius: 6px;
+}
+
+nav li:hover>.submenu {
+    display: block;
+}
+
+.submenu li a {
+    display: block;
+    padding: 0.5em 1em;
+    color: white;
+    white-space: nowrap;
+}
+
+.submenu li a:hover {
+    background-color: #003d80;
+}
+
+/* ==== MAIN CONTENT ==== */
+main {
+    max-width: 960px;
+    margin: 2rem auto;
+}
+
+section {
+    margin-bottom: 3rem;
+}
+
+p {
+    font-size: 1.1rem;
+    margin-top: 0.5em;
+    color: #444;
+}
+
+ul {
+    margin-top: 0.5em;
+    padding-left: 1.5rem;
+}
+
+ul li {
+    margin-bottom: 0.4em;
+    font-size: 1.1rem;
+}
+
+/* ==== FORMULAIRE ==== */
+form {
+    margin: 20px 0;
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgb(0 0 0 / 0.1);
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 1rem;
+}
+
+select,
+input,
+textarea {
+    width: 100%;
+    padding: 0.6rem;
+    margin-top: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    margin-top: 1rem;
+    padding: 0.8rem 1.5rem;
+    background-color: #005bbb;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #003d80;
+}
+
+/* ==== CONTACT INFO ==== */
+.contact-info {
+    background-color: #f2f2f2;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+/* ==== HERO SECTION ==== */
+.hero {
+    text-align: center;
+    padding: 3rem 1rem 4rem;
+    background: linear-gradient(135deg, #0066cc, #003366);
+    color: white;
+    border-radius: 12px;
+    margin-bottom: 3rem;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    margin-top: 1rem;
+}
+
+/* ==== HERO CTA ==== */
+.hero-cta {
+    text-align: center;
+    background-color: #0073e6;
+    color: white;
+    padding: 3rem 1rem;
+    border-radius: 12px;
+    margin: 3rem 0;
+}
+
+.hero-cta h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero-cta p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.cta-buttons a {
+    display: inline-block;
+    margin: 0 0.5rem;
+    padding: 0.75rem 1.5rem;
+    border-radius: 30px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn.primary {
+    background-color: #005bbb;
+    color: white;
+}
+
+.btn.primary:hover {
+    background-color: #003d80;
+}
+
+.btn.secondary {
+    background-color: #e6f0ff;
+    color: #005bbb;
+}
+
+.btn.secondary:hover {
+    background-color: #cce0ff;
+}
+
+/* ==== SCHOOL LINKS ==== */
+.school-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.school-links a {
+    background-color: #004080;
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease;
+}
+
+.school-links a:hover {
+    background-color: #0066cc;
+}
+
+/* ==== FEATURES ==== */
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    margin-bottom: 4rem;
+}
+
+.feature {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgb(0 0 0 / 0.1);
+    flex: 1 1 280px;
+    max-width: 320px;
+    text-align: center;
+}
+
+.feature h2 {
+    margin-bottom: 0.75rem;
+    color: #004080;
+}
+
+/* ==== TEAM ==== */
+.team {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.member {
+    background-color: white;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgb(0 0 0 / 0.1);
+    max-width: 260px;
+    text-align: center;
+}
+
+.member img {
+    border-radius: 50%;
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+}
+
+.member h3 {
+    margin-top: 1rem;
+    margin-bottom: 0.3rem;
+}
+
+/* ==== FOOTER ==== */
+footer {
+    background-color: #004080;
+    color: white;
+    text-align: center;
+    padding: 1.5rem 1rem;
+    font-size: 0.9rem;
+    margin-top: 4rem;
+    border-radius: 0 0 12px 12px;
+}
+
+/* ---------- RESET SIMPLE ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+footer {
+    background: #111;
+    color: #eee;
+    font-family: Arial, sans-serif;
+    padding-top: 40px;
+}
+
+/* ---------- CONTAINERS ---------- */
+#new-footer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px 40px;
+}
+
+/* ---------- LOGO ---------- */
+#new-footer img {
+    max-width: 180px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+/* ---------- RESEAUX SOCIAUX ---------- */
+#new-footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+#new-footer ul li {
+    margin: 5px 0;
+}
+
+#new-footer ul a {
+    color: #eee;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+#new-footer ul a:hover {
+    color: #ffcc00;
+}
+
+/* ---------- BOUTONS ---------- */
+.et_pb_button {
+    display: inline-block;
+    background: #ffcc00;
+    color: #111;
+    padding: 8px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 8px 5px 0 0;
+    transition: background 0.3s;
+}
+
+.et_pb_button:hover {
+    background: #ffaa00;
+}
+
+/* ---------- TITRES ---------- */
+#new-footer h4,
+#new-footer b {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    color: #ffcc00;
+    display: block;
+}
+
+/* ---------- INFOS ---------- */
+#new-footer p {
+    margin: 6px 0;
+    font-size: 0.95em;
+}
+
+#new-footer a[href^="tel"] {
+    color: #ffcc00;
+    text-decoration: none;
+}
+
+#new-footer a[href^="tel"]:hover {
+    text-decoration: underline;
+}
+
+/* ---------- PARTNER LOGO ---------- */
+#new-footer .et_pb_image img {
+    max-width: 150px;
+    margin-top: 15px;
+}
+
+/* ---------- SUBFOOTER ---------- */
+#subfooter {
+    border-top: 1px solid #333;
+    padding: 15px 20px;
+    text-align: center;
+    font-size: 0.85em;
+}
+
+#subfooter a {
+    color: #ffcc00;
+    text-decoration: none;
+}
+
+#subfooter a:hover {
+    text-decoration: underline;
+}
+
+
+/* ==== RESPONSIVE ==== */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .features,
+    .team {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero-cta h1 {
+        font-size: 1.8rem;
+    }
+
+    main {
+        margin: 1rem auto;
+        padding: 0 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 0 10px;
+    }
+
+    nav ul li a {
+        font-size: 1rem;
+    }
+
+    .hero p,
+    .hero-cta p {
+        font-size: 1rem;
+    }
+
+    .cta-buttons a {
+        padding: 0.6rem 1rem;
+        font-size: 0.9rem;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+    }
+}
